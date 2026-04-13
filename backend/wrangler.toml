@@ -1,0 +1,19 @@
+name = "hr-copilot-backend"
+main = "src/index.ts"
+compatibility_date = "2024-01-01"
+
+[vars]
+ENVIRONMENT = "development"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "hr-copilot-db"
+database_id = "your-database-id-here"
+
+[[kv_namespaces]]
+binding = "ANALYTICS"
+id = "your-kv-namespace-id-here"
+
+[[r2_buckets]]
+binding = "DOCUMENTS"
+bucket_name = "hr-copilot-documents"
